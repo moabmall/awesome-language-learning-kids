@@ -32,6 +32,7 @@ Children learn a language the way they learn everything else: by playing, singin
 - [ScratchJr](https://www.scratchjr.org) — First coding for ages 5–7: children snap blocks together to make characters move, jump, and talk. No reading needed to start. **Free**
 - [Memrise](https://www.memrise.com) — Vocabulary learning with video of real speakers. Best for older kids and teens. **Free tier**
 - [Rosetta Stone](https://www.rosettastone.com) — Immersive, picture-based language learning without translation. Best for older children. **Paid**
+- [Word Ladder Game (Kids CVC)](https://getwordladder.com/kids-word-ladder) — Guided phonics word-ladder puzzles (ages 5–9) plus free CC0 printable ESL worksheets in the browser, with zero ads and zero sign-up. **Free**
 
 ## Stories & Books
 
