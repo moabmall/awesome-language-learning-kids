@@ -42,6 +42,7 @@ Children learn a language the way they learn everything else: by playing, singin
 - [Oxford Owl](https://www.oxfordowl.co.uk) — Free ebooks and reading support from Oxford University Press, with guidance for parents. **Free**
 - [Storynory](https://www.storynory.com) — Free audio stories for children — fairy tales, classics, and originals, read aloud. **Free**
 - [Project Gutenberg](https://www.gutenberg.org) — The original free ebook library: public-domain children's classics, free forever, no registration. **Free**
+- [JLPT Read](https://jlptread.com/jlpt-reading) — Ad-free Japanese graded stories (N5–N1) with audio, furigana, illustrated vocabulary topic packs, and printable kana/kanji PDF worksheets. **Free tier**
 
 ## Songs, Videos & Audio
 
